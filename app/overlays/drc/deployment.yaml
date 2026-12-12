@@ -11,4 +11,5 @@ spec:
             - name: APP_ENV
               value: drc
             - name: DB_HOST
+              keteragan: Cek own repo
               value: db-drc
